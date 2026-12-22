@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const COMPLAINT =
-  "You hung 200 ornaments on me, plugged me in all night, and still act surprised that I'm dropping needles like confetti at my own funeral.";
+  "You watered me at 11:48 p.m., electrocuted me till dawn, then at 7:03 blamed me for the needles — I am a tree, not your seasonal intern.";
 const BUDGET = 200;
 
 if (
